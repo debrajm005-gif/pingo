@@ -1,0 +1,8 @@
+{
+  "appId": "com.yourname.pingo",
+  "appName": "Pingo",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

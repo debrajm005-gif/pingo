@@ -1,0 +1,28 @@
+﻿.phone-frame {
+  width: min(390px, 100%);
+  min-height: 844px;
+  background: #ffffff;
+  border-radius: 38px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.14);
+  padding: 20px 18px 108px;
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #94a3b8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 8px 4px;
+  border-radius: 999px;
+}
+
+.nav-item.active {
+  color: #2563eb;
+  background: #eff6ff;
+}

@@ -1,0 +1,99 @@
+.groups-create-btn {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.22);
+  cursor: pointer;
+}
+
+.groups-create-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 2px;
+  text-decoration: none;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.chat-item:last-child {
+  border-bottom: none;
+}
+
+.chat-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.86rem;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.group-color-blue { background: linear-gradient(135deg, #dbeafe, #bfdbfe); color: #2563eb; }
+.group-color-green { background: linear-gradient(135deg, #dcfce7, #bbf7d0); color: #16a34a; }
+.group-color-purple { background: linear-gradient(135deg, #ede9fe, #ddd6fe); color: #7c3aed; }
+.group-color-orange { background: linear-gradient(135deg, #ffedd5, #fed7aa); color: #ea580c; }
+
+.chat-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-name-row,
+.chat-preview-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.chat-name-row strong {
+  font-size: 0.94rem;
+  color: #0f172a;
+}
+
+.chat-time {
+  font-size: 0.74rem;
+  color: #94a3b8;
+}
+
+.chat-preview-row p {
+  margin: 3px 0 0;
+  font-size: 0.8rem;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-badge {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #2563eb;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
