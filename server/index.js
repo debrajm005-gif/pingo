@@ -7,6 +7,7 @@ import { MongoClient, ObjectId } from 'mongodb'
 const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017'
 const MONGODB_DB = process.env.MONGODB_DB || 'pingo'
 const PORT = process.env.PORT || 4000
+const HOST = process.env.HOST || '0.0.0.0'
 
 const client = new MongoClient(MONGODB_URI)
 
@@ -233,6 +234,6 @@ app.use((err, req, res, next) => {
 })
 
 // Bind to 0.0.0.0 so LAN devices (and the Android emulator via 10.0.2.2) can reach the API.
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`Pingo backend listening on http://0.0.0.0:${PORT}`)
+app.listen(PORT, HOST, () => {
+  console.log(`Pingo backend listening on http://${HOST}:${PORT}`)
 })
